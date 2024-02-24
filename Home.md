@@ -1,6 +1,6 @@
 Welcome to Hi-Fly Phuket development page!
 
-URL: weedgetphuket.com 
+URL: https://weedgetphuket.com 
 Cannabis Delivery in Phuket, Marketplace.
 
 Pages:
